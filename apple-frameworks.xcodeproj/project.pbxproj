@@ -35,16 +35,6 @@
 			path = "apple-frameworks";
 			sourceTree = "<group>";
 		};
-		74AA2AEB2E5EE3E800546786 /* apple-frameworksTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "apple-frameworksTests";
-			sourceTree = "<group>";
-		};
-		74AA2AF52E5EE3E800546786 /* apple-frameworksUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "apple-frameworksUITests";
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,8 +66,6 @@
 			isa = PBXGroup;
 			children = (
 				74AA2ADD2E5EE3E600546786 /* apple-frameworks */,
-				74AA2AEB2E5EE3E800546786 /* apple-frameworksTests */,
-				74AA2AF52E5EE3E800546786 /* apple-frameworksUITests */,
 				74AA2ADC2E5EE3E600546786 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -130,9 +118,6 @@
 			dependencies = (
 				74AA2AEA2E5EE3E800546786 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				74AA2AEB2E5EE3E800546786 /* apple-frameworksTests */,
-			);
 			name = "apple-frameworksTests";
 			packageProductDependencies = (
 			);
@@ -152,9 +137,6 @@
 			);
 			dependencies = (
 				74AA2AF42E5EE3E800546786 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				74AA2AF52E5EE3E800546786 /* apple-frameworksUITests */,
 			);
 			name = "apple-frameworksUITests";
 			packageProductDependencies = (

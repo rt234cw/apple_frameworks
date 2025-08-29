@@ -7,12 +7,22 @@
 
 import SwiftUI
 
-struct CloseButtonModifier: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+struct CloseButtonModifier: ViewModifier {
+    @Environment(\.dismiss) var dismiss
+    func body(content:Content) -> some View {
+        content
+            .toolbar {
+                ToolbarItem (placement: .topBarTrailing) {
+                    Button("Close") {
+                        dismiss()
+                    }
+                }
+            }
     }
 }
 
-#Preview {
-    CloseButtonModifier()
+extension View {
+    func withCloseButton() -> some View {
+        self.modifier(CloseButtonModifier())
+    }
 }

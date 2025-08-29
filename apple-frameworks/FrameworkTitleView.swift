@@ -8,11 +8,27 @@
 import SwiftUI
 
 struct FrameworkTitleView: View {
+    
+    let framework: Framework
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        VStack {
+            Image(framework.imageName)
+                .resizable()
+                .aspectRatio(contentMode: .fit)
+                .frame(width: 70, height: 70)
+            Text(framework.name)
+                .foregroundStyle(Color(.label))
+                .font(.title2)
+                .fontWeight(.semibold)
+                .scaledToFit()
+                .minimumScaleFactor(0.7)
+        }
+        
     }
 }
 
+
 #Preview {
-    FrameworkTitleView()
+    FrameworkTitleView(framework: MockData.frameworks.first!)
 }

@@ -8,10 +8,10 @@
 import SwiftUI
 
 @main
-struct apple_frameworksApp: App {
+struct apple_FrameworksApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            FrameworkGridView()
         }
     }
 }

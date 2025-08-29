@@ -1,18 +1,14 @@
-//
-//  SafariView.swift
-//  apple-frameworks
-//
-//  Created by Chen on 2025/8/29.
-//
-
 import SwiftUI
+import SafariServices
 
-struct SafariView: View {
-    var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+struct SafariView: UIViewControllerRepresentable {
+    let url: URL
+    
+    func makeUIViewController(context: UIViewControllerRepresentableContext<SafariView>) -> SFSafariViewController {
+        SFSafariViewController(url: url)
     }
-}
-
-#Preview {
-    SafariView()
+    
+    func updateUIViewController(_ uiViewController: SFSafariViewController, context: UIViewControllerRepresentableContext<SafariView>) {
+            
+    }
 }

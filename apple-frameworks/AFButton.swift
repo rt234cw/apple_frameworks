@@ -8,11 +8,19 @@
 import SwiftUI
 
 struct AFButton: View {
+    var title : String
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        Text(title)
+            .font(.title2)
+            .padding()
+            .frame(maxWidth:.infinity)
+            .fontWeight(.semibold)
+            .foregroundStyle(.white)
+            .background(.blue)
+            .clipShape(.buttonBorder)
     }
 }
 
 #Preview {
-    AFButton()
+    AFButton(title: "Sample Button")
 }
